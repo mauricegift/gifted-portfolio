@@ -13,7 +13,7 @@ const items = [
     label: "GitHub"
   },
   {
-    href: "https://whatsapp.com/channel/0029Vb3hlgX5kg7G0nFggl0Y", 
+    href: "https://whatsapp.com/channel/0029VbCpYtZLtOj5LDuj7Q1p", 
     icon: FaWhatsapp,
     label: "WhatsApp"
   },
