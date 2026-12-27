@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { SiJavascript, SiPython, SiTypescript, SiHtml5, SiCss3, SiExpress, SiNextdotjs, SiMongodb, SiPostgresql, SiSqlite, SiMysql } from "react-icons/si";
+import { SiJavascript, SiPython, SiTypescript, SiHtml5, SiCss, SiExpress, SiNextdotjs, SiMongodb, SiPostgresql, SiSqlite, SiMysql } from "react-icons/si";
 import { FaReact, FaNodeJs } from "react-icons/fa";
 import SkillMeter from "@/components/SkillMeter";
 
@@ -10,7 +10,7 @@ const skillsData = [
       { name: "JavaScript", icon: <SiJavascript className="text-yellow-400 text-xm" />, percent: 94 },
       { name: "Python", icon: <SiPython className="text-blue-400 text-xm" />, percent: 52 },
       { name: "TypeScript", icon: <SiTypescript className="text-blue-500 text-xm" />, percent: 62 },
-      { name: "HTML/CSS", icon: <div className="flex gap-1"><SiHtml5 className="text-orange-500 text-xm" /><SiCss3 className="text-blue-500 text-xm" /></div>, percent: 89 },
+      { name: "HTML/CSS", icon: <div className="flex gap-1"><SiHtml5 className="text-orange-500 text-xm" /><SiCss className="text-blue-500 text-xm" /></div>, percent: 89 },
     ]
   },
   {
